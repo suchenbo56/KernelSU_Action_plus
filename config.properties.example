@@ -10,7 +10,7 @@ AOSP_CLANG_SYSTEM=linux-x86
 AOSP_CLANG_BRANCH=master
 AOSP_CLANG_VERSION=r547379
 USE_CUSTOM_CLANG=true
-CUSTOM_CLANG_SOURCE=https://github.com/magojohnji/ZyCromerZ-Clang.git
+CUSTOM_CLANG_SOURCE=https://github.com/ZyCromerZ/Clang.git
 CUSTOM_CLANG_BRANCH=main
 
 ENABLE_GCC=false
